@@ -1,4 +1,4 @@
-# Elements of Data Processing - Assignment 2 - W05G03
+# Elements of Data Processing - Assignment 2
 
 ## Overview
 

@@ -17,3 +17,5 @@ mi_results = pd.Series(mi, index=X.columns)
 # Print Results
 print(f'Mutual Information between seatbelt usage and injury severity: {mi[0]}')
 print(mi_results.sort_values(ascending=False))
+
+#test test
